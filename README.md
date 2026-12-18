@@ -26,10 +26,9 @@ Discovered devices are stored in `~/.local/state/magichomectl/devices.json`.
 ## Install
 
 ```
-./install.sh
+./make.sh            # install as `magichomectl` in ~/.local/bin
+./make.sh uninstall  # remove
 ```
-
-Installs as `magichomectl` in `~/.local/bin`. Uninstall with `./uninstall.sh`.
 
 ## AI usage
 
