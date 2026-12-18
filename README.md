@@ -32,7 +32,7 @@ Discovered devices are stored in `~/.local/state/magichomectl/devices.json`.
 
 ## AI usage
 
-AI-assisted project (analysis, README, install scripts). Protocol reverse-engineered from jangxx/node-magichome and MoonLiightz/magic-home.
+AI-assisted project (main script, README, build scripts). Protocol reverse-engineered from jangxx/node-magichome and MoonLiightz/magic-home.
 
 ## License
 
