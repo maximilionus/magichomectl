@@ -4,14 +4,14 @@
 Protocol reverse-engineered from jangxx/node-magichome and MoonLiightz/magic-home.
 Control channel: TCP port 5577. Discovery: UDP broadcast 48899 'HF-A11ASSISTHREAD'.
 
-Discovered devices are persisted to ~/.local/state/magic-led-control/devices.json
+Discovered devices are persisted to ~/.local/state/magichomectl/devices.json
 keyed by MAC address, with an optional user-assigned name for easy control by name.
 """
 import socket, struct, sys, os, json, time, random
 from pathlib import Path
 
 PORT = 5577
-STATE_DIR = Path(os.environ.get("XDG_STATE_HOME", Path.home() / ".local" / "state")) / "magic-led-control"
+STATE_DIR = Path(os.environ.get("XDG_STATE_HOME", Path.home() / ".local" / "state")) / "magichomectl"
 DEVICES_FILE = STATE_DIR / "devices.json"
 
 # ---------------------------------------------------------------------------
