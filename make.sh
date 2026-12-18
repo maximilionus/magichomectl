@@ -18,6 +18,11 @@ case "${1:-install}" in
         else
             echo "$BIN not installed"
         fi
+        STATE="${XDG_STATE_HOME:-${HOME}/.local/state}/magichomectl"
+        if [ -d "$STATE" ]; then
+            rm -rf "$STATE"
+            echo "removed $STATE"
+        fi
         ;;
     *)
         echo "usage: ./make.sh [install|uninstall]" >&2
