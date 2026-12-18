@@ -262,7 +262,7 @@ def parse_color(spec):
 # ---------------------------------------------------------------------------
 
 def usage():
-    print("usage: mh_control.py <target> [command]")
+    print("usage: magichomectl <target> [command]")
     print("  <target>: device name, MAC, or IP (use 'scan' to find devices)")
     print("commands:")
     print("  scan [subnet]        discover Magic Home devices and save to registry")

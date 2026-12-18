@@ -3,7 +3,7 @@ set -eu
 
 PREFIX="${HOME}/.local"
 BIN="${PREFIX}/bin/magichomectl"
-SRC="$(cd "$(dirname "$0")" && pwd)/mh_control.py"
+SRC="$(cd "$(dirname "$0")" && pwd)/magichomectl.py"
 
 case "${1:-install}" in
     install)
